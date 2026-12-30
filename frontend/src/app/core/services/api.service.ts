@@ -15,7 +15,7 @@ import {
 
 @Injectable({ providedIn: 'root' })
 export class ApiService {
-  private readonly baseUrl = 'http://localhost:8080/api';
+  private readonly baseUrl = 'https://cantolao.onrender.com/api';
 
   constructor(private http: HttpClient) {}
 
