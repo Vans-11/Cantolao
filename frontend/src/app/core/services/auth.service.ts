@@ -5,7 +5,7 @@ import { LoginRequest, LoginResponse } from '../models/cantolao.models';
 
 @Injectable({ providedIn: 'root' })
 export class AuthService {
-  private readonly apiUrl = 'http://localhost:8080/api/auth';
+  private readonly apiUrl = 'https://cantolao.onrender.com/api/auth';
   private readonly tokenKey = 'cantolao_jwt_token';
   private readonly userKey = 'cantolao_admin_user';
 
